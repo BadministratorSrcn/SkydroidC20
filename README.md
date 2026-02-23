@@ -209,6 +209,5 @@ Physical testing results are welcome! If you have a Skydroid C20, please test an
 2. Response format from read commands
 3. Any undocumented behavior
 
-## License
+You can support with your stars ^^
 
-MIT
